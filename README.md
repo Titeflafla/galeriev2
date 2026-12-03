@@ -50,3 +50,6 @@ Mise à jour via le fichier update.php
 07/08/2014 : ajout d'une option pour uploader plusieur images. 
 Mise à jour via le fichier update1.php
 Modification du fichier global.php pourqu'il prenne en compte l'upload multiple
+
+
+<img width="572" height="2268" alt="image" src="https://github.com/user-attachments/assets/6dceabe0-811d-4eee-b4e4-e93b2875b461" />
